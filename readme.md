@@ -36,7 +36,7 @@ Now, the possibilities are almost endless. You might:
 
 ## Models
 
-* [GPT4 vision](https://platform.openai.com/docs/guides/vision), including 4O, O1, O3, and derivatives
+* [GPT4 vision](https://platform.openai.com/docs/guides/vision), including 4O, O1, O3, GPT-5 chat, and derivatives
 * [Google Gemini pro vision](https://blog.google/technology/ai/google-gemini-ai/), including the latest 1.5 Flash, 1.5 Flash 8B, Flash 2.0,  Flash 2.0 Lite Preview, 2.5 Flash, and 2.5 Pro models.
 * [Claude 3 and 4 (Haiku, Sonett, and Opus)](https://docs.anthropic.com/claude/docs/vision)
 * [Pixtral Large](https://mistral.ai/en/news/pixtral-large)
