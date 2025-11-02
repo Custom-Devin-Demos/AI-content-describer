@@ -478,6 +478,14 @@ class O4Mini(BaseGPT):
 	internal_model_name = "o4-mini"
 
 
+class GPT5Chat(BaseGPT):
+	name = "GPT-5 chat"
+	# translators: the description for the GPT-5 chat model in the model configuration dialog
+	description = _("OpenAI's next-generation multimodal chat model with enhanced reasoning and conversation capabilities")
+	about_url = "https://openai.com/index/gpt-5/"
+	internal_model_name = "gpt-5-chat-latest"
+
+
 class PollinationsAI(BaseGPT):
 	name = "Pollinations (OpenAI)"
 	# translators: The description for the PollinationsAI model with OpenAI support in the model selection dialog.
@@ -1147,6 +1155,7 @@ class VivoBlueLMVision(BaseDescriptionService):
 models = [
 	PollinationsAI(),
 	GPT4O(),
+	GPT5Chat(),
 	O4Mini(),
 	O3(),
 	O3Mini(),
